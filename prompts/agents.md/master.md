@@ -181,6 +181,11 @@ Example: ORM class `AnalyticsInstallation` or `analytics_installation`; applicat
 
 - Verify response behavior, relevant database changes, and important business behavior.
 
+#### Unit tests
+- The unit tests directory should mirror the applications.
+- Unit tests of different code files should be in different test files. The code that are in different files should not have their tests stuck together.
+- A unit test file's name should mention the name of the file it is testing. For example - unit tests of `audit_controller.xyz` should be in `test_audit_controller.xyz` or `audit_controller_test.xyz` based on language convention.
+
 #### Assertions
 
 - Assertions should clearly express the behavior being verified.
